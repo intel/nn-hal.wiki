@@ -1,6 +1,7 @@
 Welcome to the nn-hal wiki!
 
-This nn-hal repository supports two different HAL architecture versions for Android
+This nn-hal repository supports two different Hardware Abstraction Layer (HAL) architecture versions for Android
 * [Intel_movidius_nn_hal](https://github.com/intel/nn-hal/tree/master/Intel_movidius_nn_hal)
 * [vpu-hal2](https://github.com/intel/nn-hal/tree/master/vpu-hal2)
 
+These Neural network HAL supports Android version above O MR1
