@@ -1,0 +1,1 @@
+https://github.com/intel/nn-hal/wiki/home/Intel®-Movidius™-Neural-Networks-HAL
